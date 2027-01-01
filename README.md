@@ -1,18 +1,12 @@
-# Awesome-AI-Model-Card-Management
+# Awesome AI Model Card Management
 
-## Top AI Model Card Management Ecosystem
+## Top AI Model Card Management, AI Governance & Model Risk Platforms (2027)
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Model Card Generation, AI Documentation, Governance Compliance, Fairness Reporting & AI-BOM Transparency*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Model Card Generation, Automated AI Documentation, EU AI Act & NIST AI RMF Compliance, Fairness Reporting, and AI-BOM Transparency*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model Card Management**. These tools standardize, generate, validate, and govern structured documentation for machine learning and foundation models—capturing intended use cases, training data provenance, evaluation benchmarks, bias/fairness metrics, security posture, and regulatory compliance (EU AI Act, NIST AI RMF, ISO/IEC 42001).
+This repository tracks leading **SaaS platforms** and **open-source projects** for **AI Model Card Management** and **model risk governance**. These tools standardize, generate, validate, and govern structured documentation for machine learning and foundation models—capturing intended use cases, training data provenance, evaluation benchmarks, bias/fairness metrics, security posture, and regulatory compliance (EU AI Act, NIST AI RMF, ISO/IEC 42001).
 
 
 
