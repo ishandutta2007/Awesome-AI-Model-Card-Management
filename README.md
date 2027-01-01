@@ -1,2 +1,132 @@
 # Awesome-AI-Model-Card-Management
 
+# Top AI Model Card Management Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on AI Model Card Generation, AI Documentation, Governance Compliance, Fairness Reporting & AI-BOM Transparency*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model Card Management**. These tools standardize, generate, validate, and govern structured documentation for machine learning and foundation models—capturing intended use cases, training data provenance, evaluation benchmarks, bias/fairness metrics, security posture, and regulatory compliance (EU AI Act, NIST AI RMF, ISO/IEC 42001).
+
+**Examples** include JFrog Model Card Management, Hugging Face, Credo AI, Holistic AI, Weights & Biases, Databricks, Arthur AI, Fiddler AI, ValidMind, and ModelOp (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, automated programmatic model card generation, schema validation, fairness/explainability reporting, and CycloneDX/SPDX AI-BOM metadata export — ideal for AI governance leads, MLOps engineers, model risk managers, and ML researchers.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[JFrog Model Card Management (Artifactory)](https://jfrog.com)**  
+  Enterprise AI registry governance solution that centralizes, versions, and enforces structured model cards alongside security scan results, licensing metadata, and promotion policies.
+
+- **[Hugging Face Hub (Model Cards)](https://huggingface.co)**  
+  Collaborative AI repository standardizing YAML-frontmatter and Markdown model cards with automated evaluation leaderboards, carbon footprint metrics, and dataset/license tagging.
+
+- **[Credo AI](https://credo.ai)**  
+  Enterprise AI governance and risk management platform that automates standardized model cards, policy packs, and compliance evidence for the EU AI Act and NIST AI RMF.
+
+- **[Holistic AI](https://holisticai.com)**  
+  AI governance, risk, and compliance (GRC) suite providing automated model documentation, fairness/robustness audits, and centralized AI inventory reporting.
+
+- **[Weights & Biases (Model Registry & Reports)](https://wandb.ai)**  
+  MLOps and LLMOps platform enabling teams to link live evaluation runs, dataset lineage, and interactive Markdown model cards directly to registered model versions.
+
+- **[Databricks (Unity Catalog & MLflow)](https://databricks.com)**  
+  Unified data and AI governance platform attaching rich Markdown descriptions, lineage graphs, evaluation tags, and RBAC approvals to registered models.
+
+- **[Arthur AI](https://arthur.ai)**  
+  AI performance, explainability, and governance platform generating continuous model behavior reports, bias scorecards, and compliance documentation.
+
+- **[Fiddler AI](https://fiddler.ai)**  
+  AI observability and model risk management platform delivering automated explainability reports, drift/fairness scorecards, and auditable model documentation.
+
+- **[ValidMind](https://validmind.com)**  
+  Automated model risk management (MRM) and documentation platform built to generate regulatory-grade validation reports and model cards for financial and enterprise AI.
+
+- **[ModelOp](https://modelop.com)**  
+  Enterprise AI governance software orchestrating model inventories, standardized model cards, risk assessments, and lifecycle compliance gates across multi-cloud environments.
+
+## Open-Source GitHub Projects
+
+- **[Google Model Card Toolkit](https://github.com)**  
+  Official open-source Python library and JSON/Protobuf schema for automating the collection of ML metadata, dataset statistics, and fairness metrics into HTML/Markdown model cards.
+
+- **[Hugging Face ModelCard API (`huggingface_hub`)](https://github.com)**  
+  Open-source Python API and Jinja2 templating engine for programmatically creating, parsing, validating, and pushing structured YAML/Markdown model cards.
+
+- **[skops (Model Cards)](https://github.com)**  
+  Open-source scikit-learn ecosystem library providing automated `Card` builders that inspect estimators, hyperparameters, permutation importances, and evaluation plots into reproducible model cards.
+
+- **[Salesforce AI Model Cards](https://github.com)**  
+  Open-source framework and standardized templates for documenting ethical considerations, intended uses, limitations, and safety evaluations of generative and predictive models.
+
+- **[Microsoft Responsible AI Toolbox (RAI Dashboard & Scorecard)](https://github.com)**  
+  Comprehensive open-source suite combining error analysis, interpretability, fairness metrics, and automated PDF/HTML Responsible AI scorecards for model documentation.
+
+- **[IBM AI FactSheets 360](https://github.com)**  
+  Open-source methodology, schemas, and Python tooling for automatically capturing lifecycle provenance, training lineage, and governance facts into auditable AI FactSheets.
+
+- **[Giskard](https://github.com)**  
+  Open-source testing and quality assurance library that scans ML and LLM models for bias, hallucination, and robustness issues, exporting structured scan reports for model cards.
+
+- **[Fairlearn](https://github.com)**  
+  Community-driven open-source Python toolkit for assessing and mitigating demographic fairness disparities and generating standardized fairness comparison tables.
+
+- **[IBM AI Fairness 360 (AIF360)](https://github.com)**  
+  Extensible open-source library offering 70+ fairness metrics and bias mitigation algorithms whose outputs directly populate model card ethical and bias sections.
+
+- **[VerifyML](https://github.com)**  
+  Open-source governance framework that extends Google's Model Card Toolkit with automated fairness, explainability, and model-risk validation tests in CI/CD.
+
+- **[MLflow (Model Descriptions & Evaluation Artifacts)](https://github.com)**  
+  Open-source MLOps registry supporting versioned Markdown model cards, logged evaluation tables, SHAP explainability plots, and dataset signatures.
+
+- **[Kubeflow Model Registry](https://github.com)**  
+  Kubernetes-native open-source metadata store allowing teams to attach custom properties, lineage artifacts, and documentation links to registered models.
+
+- **[KitOps (ModelKits)](https://github.com)**  
+  Open-source OCI packaging standard (`Kitfile`) that bundles human-readable model documentation, weights, datasets, and code into a single versioned, signed artifact.
+
+- **[CycloneDX AI-BOM / ML-BOM](https://github.com)**  
+  Open-source OWASP standard and CLI ecosystem for machine-readable model cards capturing model architecture, training datasets, hyperparameters, and licenses in JSON/XML.
+
+- **[OpenMetadata](https://github.com)**  
+  Open-source metadata and governance catalog supporting ML model entities, feature lineage, ownership, tiering, and rich Markdown documentation.
+
+- **[DataHub](https://github.com)**  
+  Open-source metadata platform providing first-class `MLModel` and `MLModelGroup` entities to document metrics, hyperparameters, training data lineage, and governance tags.
+
+### Additional Strong Open-Source Options
+
+- **[SHAP (SHapley Additive exPlanations)](https://github.com)** for generating feature-attribution summaries and plots embedded in tabular and vision model cards.
+- **[Evidently AI](https://github.com)** for generating standalone HTML/JSON data drift, model quality, and LLM evaluation reports attached to model versions.
+- **[Datasheets for Datasets Templates](https://github.com)** for standardized Markdown/LaTeX documentation of training and evaluation datasets referenced in model cards.
+- **[AI Verify (IMDA Singapore)](https://github.com)** for open-source AI governance testing workflows generating standardized transparency and technical test reports.
+- **[QUACK / Croissant (MLCommons)](https://github.com)** for standardized, machine-readable JSON-LD dataset metadata linked inside modern model cards.
+
+**Frameworks for building custom systems**: Combine **skops** or **Google Model Card Toolkit** (automated card generation) with **Giskard + Fairlearn** (bias, robustness & hallucination benchmarks), **CycloneDX ML-BOM** (machine-readable compliance schema), and **MLflow Model Registry** or **KitOps** (versioned storage & promotion gating) for end-to-end open-source model card management.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Model cards must be kept synchronized with automated CI/CD evaluation pipelines to avoid stale documentation; static markdown files alone do not guarantee regulatory compliance without continuous monitoring.
+- Self-hosted open-source solutions require proper access controls, versioning discipline, and audit trail retention.
+
+---
+
+**Made for AI governance leads, MLOps engineers, model risk managers, and open-source builders.**
