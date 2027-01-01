@@ -150,6 +150,16 @@ Star the repo if you find it useful!
 
 ---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Model-Card-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Model-Card-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Model Card Management**! If you find this curated list helpful for your AI governance, MLOps, or compliance workflows, please consider **starring, forking, and sharing** the repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+---
 
 **Made for AI governance leads, MLOps engineers, model risk managers, and open-source builders.**
