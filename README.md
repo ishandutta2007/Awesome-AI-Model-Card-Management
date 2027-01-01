@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 🌐 Sector Overview & Market Dynamics
 
 The global AI governance, model risk management, and model card management market is estimated at **$350M–$500M+ in 2026** and is projected to surpass **$1.5B by 2030** as regulations like the EU AI Act and NIST AI RMF mandate standardized model documentation. The sector is **moderately fragmented**, with hyperscale data/MLOps platforms (Databricks, Hugging Face, JFrog) competing alongside specialized AI GRC and observability vendors (Credo AI, Holistic AI, Fiddler AI, ValidMind) rather than a single winner-take-all incumbent.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limit |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global AI governance, model risk management, and model card management marke
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[MLflow (Model Descriptions & Evaluation Artifacts)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps registry supporting versioned Markdown model cards, logged evaluation tables, SHAP explainability plots, and dataset signatures.
@@ -112,7 +112,7 @@ The global AI governance, model risk management, and model card management marke
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -130,7 +130,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
