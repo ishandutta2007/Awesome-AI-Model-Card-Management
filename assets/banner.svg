@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome AI Model Card Management Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141b38"/>
+      <stop offset="100%" stop-color="#1b143a"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;180;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Line -->
+  <path d="M 60 270 Q 300 220 600 265 T 1140 240" fill="none" stroke="url(#accent-grad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Floating Decorative Model Card Nodes (Background Layer) -->
+  <g opacity="0.22">
+    <rect x="920" y="46" width="210" height="64" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="936" y="62" width="76" height="8" rx="4" fill="#38bdf8"/>
+    <rect x="936" y="80" width="140" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="936" y="92" width="110" height="6" rx="3" fill="#64748b"/>
+  </g>
+
+  <g opacity="0.22">
+    <rect x="960" y="198" width="190" height="64" rx="10" fill="#1e293b" stroke="#c084fc" stroke-width="1.2">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="976" y="214" width="88" height="8" rx="4" fill="#c084fc"/>
+    <rect x="976" y="232" width="130" height="6" rx="3" fill="#94a3b8"/>
+    <rect x="976" y="244" width="95" height="6" rx="3" fill="#64748b"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Highest Paint Order) -->
+  <g>
+    <rect x="64" y="64" width="210" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="169" y="83" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" letter-spacing="0.8">CURATED ECOSYSTEM • 2027</text>
+
+    <text x="64" y="142" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome AI Model Card Management
+    </text>
+
+    <text x="64" y="184" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      SaaS Platforms &amp; Open-Source Tools for AI Governance, Compliance &amp; AI-BOM Transparency
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 214)">
+      <rect x="0" y="0" width="142" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="71" y="20" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">EU AI Act &amp; NIST</text>
+
+      <rect x="156" y="0" width="150" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="231" y="20" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">Fairness &amp; Bias</text>
+
+      <rect x="320" y="0" width="164" height="30" rx="15" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+      <text x="402" y="20" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">CycloneDX AI-BOM</text>
+    </g>
+  </g>
+</svg>

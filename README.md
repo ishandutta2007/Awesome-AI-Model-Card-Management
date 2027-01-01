@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome AI Model Card Management Banner" width="100%" />
+</p>
+
 # Awesome AI Model Card Management
 
 ## Top AI Model Card Management, AI Governance & Model Risk Platforms (2027)
