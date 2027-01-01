@@ -63,117 +63,50 @@ The global AI governance, model risk management, and model card management marke
 
 ## Open-Source GitHub Projects
 
-
-
-- **[Google Model Card Toolkit](https://github.com)**  
-
-  Official open-source Python library and JSON/Protobuf schema for automating the collection of ML metadata, dataset statistics, and fairness metrics into HTML/Markdown model cards.
-
-
-
-- **[Hugging Face ModelCard API (`huggingface_hub`)](https://github.com)**  
-
-  Open-source Python API and Jinja2 templating engine for programmatically creating, parsing, validating, and pushing structured YAML/Markdown model cards.
-
-
-
-- **[skops (Model Cards)](https://github.com)**  
-
-  Open-source scikit-learn ecosystem library providing automated `Card` builders that inspect estimators, hyperparameters, permutation importances, and evaluation plots into reproducible model cards.
-
-
-
-- **[Salesforce AI Model Cards](https://github.com)**  
-
-  Open-source framework and standardized templates for documenting ethical considerations, intended uses, limitations, and safety evaluations of generative and predictive models.
-
-
-
-- **[Microsoft Responsible AI Toolbox (RAI Dashboard & Scorecard)](https://github.com)**  
-
-  Comprehensive open-source suite combining error analysis, interpretability, fairness metrics, and automated PDF/HTML Responsible AI scorecards for model documentation.
-
-
-
-- **[IBM AI FactSheets 360](https://github.com)**  
-
-  Open-source methodology, schemas, and Python tooling for automatically capturing lifecycle provenance, training lineage, and governance facts into auditable AI FactSheets.
-
-
-
-- **[Giskard](https://github.com)**  
-
-  Open-source testing and quality assurance library that scans ML and LLM models for bias, hallucination, and robustness issues, exporting structured scan reports for model cards.
-
-
-
-- **[Fairlearn](https://github.com)**  
-
-  Community-driven open-source Python toolkit for assessing and mitigating demographic fairness disparities and generating standardized fairness comparison tables.
-
-
-
-- **[IBM AI Fairness 360 (AIF360)](https://github.com)**  
-
-  Extensible open-source library offering 70+ fairness metrics and bias mitigation algorithms whose outputs directly populate model card ethical and bias sections.
-
-
-
-- **[VerifyML](https://github.com)**  
-
-  Open-source governance framework that extends Google's Model Card Toolkit with automated fairness, explainability, and model-risk validation tests in CI/CD.
-
-
-
-- **[MLflow (Model Descriptions & Evaluation Artifacts)](https://github.com)**  
-
+- **[MLflow (Model Descriptions & Evaluation Artifacts)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps registry supporting versioned Markdown model cards, logged evaluation tables, SHAP explainability plots, and dataset signatures.
 
+- **[SHAP (SHapley Additive exPlanations)](https://github.com/shap/shap)** [![GitHub stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
+  Open-source explainability library for generating feature-attribution summaries and plots embedded in tabular, NLP, and vision model cards.
 
-
-- **[Kubeflow Model Registry](https://github.com)**  
-
-  Kubernetes-native open-source metadata store allowing teams to attach custom properties, lineage artifacts, and documentation links to registered models.
-
-
-
-- **[KitOps (ModelKits)](https://github.com)**  
-
-  Open-source OCI packaging standard (`Kitfile`) that bundles human-readable model documentation, weights, datasets, and code into a single versioned, signed artifact.
-
-
-
-- **[CycloneDX AI-BOM / ML-BOM](https://github.com)**  
-
-  Open-source OWASP standard and CLI ecosystem for machine-readable model cards capturing model architecture, training datasets, hyperparameters, and licenses in JSON/XML.
-
-
-
-- **[OpenMetadata](https://github.com)**  
-
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Open-source metadata and governance catalog supporting ML model entities, feature lineage, ownership, tiering, and rich Markdown documentation.
 
-
-
-- **[DataHub](https://github.com)**  
-
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Open-source metadata platform providing first-class `MLModel` and `MLModelGroup` entities to document metrics, hyperparameters, training data lineage, and governance tags.
 
+- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
+  Open-source ML and LLM observability framework for generating standalone HTML/JSON data drift, model quality, and evaluation reports attached to model versions.
 
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+  Open-source testing and quality assurance library that scans ML and LLM models for bias, hallucination, and robustness issues, exporting structured scan reports for model cards.
 
-### Additional Strong Open-Source Options
+- **[Hugging Face ModelCard API (`huggingface_hub`)](https://github.com/huggingface/huggingface_hub)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
+  Open-source Python API and Jinja2 templating engine for programmatically creating, parsing, validating, and pushing structured YAML/Markdown model cards.
 
+- **[IBM AI Fairness 360 (AIF360)](https://github.com/Trusted-AI/AIF360)** [![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social&color=white)](https://github.com/Trusted-AI/AIF360/stargazers)  
+  Extensible open-source library offering 70+ fairness metrics and bias mitigation algorithms whose outputs directly populate model card ethical and bias sections.
 
+- **[Fairlearn](https://github.com/fairlearn/fairlearn)** [![GitHub stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
+  Community-driven open-source Python toolkit for assessing and mitigating demographic fairness disparities and generating standardized fairness comparison tables.
 
-- **[SHAP (SHapley Additive exPlanations)](https://github.com)** for generating feature-attribution summaries and plots embedded in tabular and vision model cards.
+- **[Microsoft Responsible AI Toolbox (RAI Dashboard & Scorecard)](https://github.com/microsoft/responsible-ai-toolbox)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social&color=white)](https://github.com/microsoft/responsible-ai-toolbox/stargazers)  
+  Comprehensive open-source suite combining error analysis, interpretability, fairness metrics, and automated PDF/HTML Responsible AI scorecards for model documentation.
 
-- **[Evidently AI](https://github.com)** for generating standalone HTML/JSON data drift, model quality, and LLM evaluation reports attached to model versions.
+- **[KitOps (ModelKits)](https://github.com/kitops-ml/kitops)** [![GitHub stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
+  Open-source OCI packaging standard (`Kitfile`) that bundles human-readable model documentation, weights, datasets, and code into a single versioned, signed artifact.
 
-- **[Datasheets for Datasets Templates](https://github.com)** for standardized Markdown/LaTeX documentation of training and evaluation datasets referenced in model cards.
+- **[CycloneDX AI-BOM / ML-BOM](https://github.com/CycloneDX/specification)** [![GitHub stars](https://img.shields.io/github/stars/CycloneDX/specification?style=social&color=white)](https://github.com/CycloneDX/specification/stargazers)  
+  Open-source OWASP standard and CLI ecosystem for machine-readable model cards capturing model architecture, training datasets, hyperparameters, and licenses in JSON/XML.
 
-- **[AI Verify (IMDA Singapore)](https://github.com)** for open-source AI governance testing workflows generating standardized transparency and technical test reports.
+- **[skops (Model Cards)](https://github.com/skops-dev/skops)** [![GitHub stars](https://img.shields.io/github/stars/skops-dev/skops?style=social&color=white)](https://github.com/skops-dev/skops/stargazers)  
+  Open-source scikit-learn ecosystem library providing automated `Card` builders that inspect estimators, hyperparameters, permutation importances, and evaluation plots into reproducible model cards.
 
-- **[QUACK / Croissant (MLCommons)](https://github.com)** for standardized, machine-readable JSON-LD dataset metadata linked inside modern model cards.
+- **[Google Model Card Toolkit](https://github.com/tensorflow/model-card-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers)  
+  Official open-source Python library and JSON/Protobuf schema for automating the collection of ML metadata, dataset statistics, and fairness metrics into HTML/Markdown model cards.
+
+- **[Kubeflow Model Registry](https://github.com/kubeflow/model-registry)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
+  Kubernetes-native open-source metadata store allowing teams to attach custom properties, lineage artifacts, and documentation links to registered models.
 
 
 
