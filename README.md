@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global AI governance, model risk management, and model card management market is estimated at **$350M–$500M+ in 2026** and is projected to surpass **$1.5B by 2030** as regulations like the EU AI Act and NIST AI RMF mandate standardized model documentation. The sector is **moderately fragmented**, with hyperscale data/MLOps platforms (Databricks, Hugging Face, JFrog) competing alongside specialized AI GRC and observability vendors (Credo AI, Holistic AI, Fiddler AI, ValidMind) rather than a single winner-take-all incumbent.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limit |
