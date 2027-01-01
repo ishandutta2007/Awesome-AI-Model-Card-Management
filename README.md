@@ -67,49 +67,49 @@ The global AI governance, model risk management, and model card management marke
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[MLflow (Model Descriptions & Evaluation Artifacts)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow (Model Descriptions & Evaluation Artifacts)](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps registry supporting versioned Markdown model cards, logged evaluation tables, SHAP explainability plots, and dataset signatures.
 
-- **[SHAP (SHapley Additive exPlanations)](https://github.com/shap/shap)** [![GitHub stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
+- **[SHAP (SHapley Additive exPlanations)](https://github.com/shap/shap)** [![GitHub_Stars](https://img.shields.io/github/stars/shap/shap?style=social&color=white)](https://github.com/shap/shap/stargazers)  
   Open-source explainability library for generating feature-attribution summaries and plots embedded in tabular, NLP, and vision model cards.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Open-source metadata and governance catalog supporting ML model entities, feature lineage, ownership, tiering, and rich Markdown documentation.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Open-source metadata platform providing first-class `MLModel` and `MLModelGroup` entities to document metrics, hyperparameters, training data lineage, and governance tags.
 
-- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
+- **[Evidently AI](https://github.com/evidentlyai/evidently)** [![GitHub_Stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social&color=white)](https://github.com/evidentlyai/evidently/stargazers)  
   Open-source ML and LLM observability framework for generating standalone HTML/JSON data drift, model quality, and evaluation reports attached to model versions.
 
-- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
+- **[Giskard](https://github.com/Giskard-AI/giskard)** [![GitHub_Stars](https://img.shields.io/github/stars/Giskard-AI/giskard?style=social&color=white)](https://github.com/Giskard-AI/giskard/stargazers)  
   Open-source testing and quality assurance library that scans ML and LLM models for bias, hallucination, and robustness issues, exporting structured scan reports for model cards.
 
-- **[Hugging Face ModelCard API (`huggingface_hub`)](https://github.com/huggingface/huggingface_hub)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
+- **[Hugging Face ModelCard API (`huggingface_hub`)](https://github.com/huggingface/huggingface_hub)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
   Open-source Python API and Jinja2 templating engine for programmatically creating, parsing, validating, and pushing structured YAML/Markdown model cards.
 
-- **[IBM AI Fairness 360 (AIF360)](https://github.com/Trusted-AI/AIF360)** [![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social&color=white)](https://github.com/Trusted-AI/AIF360/stargazers)  
+- **[IBM AI Fairness 360 (AIF360)](https://github.com/Trusted-AI/AIF360)** [![GitHub_Stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social&color=white)](https://github.com/Trusted-AI/AIF360/stargazers)  
   Extensible open-source library offering 70+ fairness metrics and bias mitigation algorithms whose outputs directly populate model card ethical and bias sections.
 
-- **[Fairlearn](https://github.com/fairlearn/fairlearn)** [![GitHub stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
+- **[Fairlearn](https://github.com/fairlearn/fairlearn)** [![GitHub_Stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social&color=white)](https://github.com/fairlearn/fairlearn/stargazers)  
   Community-driven open-source Python toolkit for assessing and mitigating demographic fairness disparities and generating standardized fairness comparison tables.
 
-- **[Microsoft Responsible AI Toolbox (RAI Dashboard & Scorecard)](https://github.com/microsoft/responsible-ai-toolbox)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social&color=white)](https://github.com/microsoft/responsible-ai-toolbox/stargazers)  
+- **[Microsoft Responsible AI Toolbox (RAI Dashboard & Scorecard)](https://github.com/microsoft/responsible-ai-toolbox)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social&color=white)](https://github.com/microsoft/responsible-ai-toolbox/stargazers)  
   Comprehensive open-source suite combining error analysis, interpretability, fairness metrics, and automated PDF/HTML Responsible AI scorecards for model documentation.
 
-- **[KitOps (ModelKits)](https://github.com/kitops-ml/kitops)** [![GitHub stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
+- **[KitOps (ModelKits)](https://github.com/kitops-ml/kitops)** [![GitHub_Stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers)  
   Open-source OCI packaging standard (`Kitfile`) that bundles human-readable model documentation, weights, datasets, and code into a single versioned, signed artifact.
 
-- **[CycloneDX AI-BOM / ML-BOM](https://github.com/CycloneDX/specification)** [![GitHub stars](https://img.shields.io/github/stars/CycloneDX/specification?style=social&color=white)](https://github.com/CycloneDX/specification/stargazers)  
+- **[CycloneDX AI-BOM / ML-BOM](https://github.com/CycloneDX/specification)** [![GitHub_Stars](https://img.shields.io/github/stars/CycloneDX/specification?style=social&color=white)](https://github.com/CycloneDX/specification/stargazers)  
   Open-source OWASP standard and CLI ecosystem for machine-readable model cards capturing model architecture, training datasets, hyperparameters, and licenses in JSON/XML.
 
-- **[skops (Model Cards)](https://github.com/skops-dev/skops)** [![GitHub stars](https://img.shields.io/github/stars/skops-dev/skops?style=social&color=white)](https://github.com/skops-dev/skops/stargazers)  
+- **[skops (Model Cards)](https://github.com/skops-dev/skops)** [![GitHub_Stars](https://img.shields.io/github/stars/skops-dev/skops?style=social&color=white)](https://github.com/skops-dev/skops/stargazers)  
   Open-source scikit-learn ecosystem library providing automated `Card` builders that inspect estimators, hyperparameters, permutation importances, and evaluation plots into reproducible model cards.
 
-- **[Google Model Card Toolkit](https://github.com/tensorflow/model-card-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers)  
+- **[Google Model Card Toolkit](https://github.com/tensorflow/model-card-toolkit)** [![GitHub_Stars](https://img.shields.io/github/stars/tensorflow/model-card-toolkit?style=social&color=white)](https://github.com/tensorflow/model-card-toolkit/stargazers)  
   Official open-source Python library and JSON/Protobuf schema for automating the collection of ML metadata, dataset statistics, and fairness metrics into HTML/Markdown model cards.
 
-- **[Kubeflow Model Registry](https://github.com/kubeflow/model-registry)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
+- **[Kubeflow Model Registry](https://github.com/kubeflow/model-registry)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
   Kubernetes-native open-source metadata store allowing teams to attach custom properties, lineage artifacts, and documentation links to registered models.
 
 
